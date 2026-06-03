@@ -1,0 +1,14 @@
+
+target/
+dbt_packages/
+logs/
+# Credentials — NEVER commit
+.env
+.env.*
+profiles.yml
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+dbt-env/
