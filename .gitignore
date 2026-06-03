@@ -5,6 +5,7 @@ logs/
 # Credentials — NEVER commit
 .env
 .env.*
+!.env.example
 profiles.yml
 
 # Python
