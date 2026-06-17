@@ -22,6 +22,7 @@ reviews as (
     group by 1
 )
 select
+    date_trunc('month', purchased_at)::date as purchase_month,
     o.order_id,
     o.customer_id,
     c.customer_unique_id,
